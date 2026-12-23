@@ -268,7 +268,7 @@ Repository directories structure overview
 ```sh
 .
 ├── platforms/
-│   └── nginx-php-5/
+│   └── nginx-php-8.5/
 │       ├── container/
 │       │   ├── config
 │       │   ├── .env
